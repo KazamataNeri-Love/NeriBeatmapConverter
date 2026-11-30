@@ -184,7 +184,7 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(PORT, () => {
   const actual = server.address().port;          // PORT=0 时由系统分配 → 打印真实端口（测试靠它拿地址）
-  console.log('SeriousBeatmapConverter 已启动： http://localhost:' + actual + '/');
+  console.log('NeriBeatmapConverter 已启动： http://localhost:' + actual + '/');
   console.log('（Ctrl+C 停止；跨源隔离 ' + (COI ? '已开启' : '关闭') + '，需要时用 CROSS_ORIGIN_ISOLATION=1 打开）');
   ffmpegStatus().then(s => console.log(s.available
     ? `本地 ffmpeg 接口可用：${s.version}（${s.encoders.join(' / ')}）→ 网页端 MP3 走 ffmpeg`

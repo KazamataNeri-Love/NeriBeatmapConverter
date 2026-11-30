@@ -1,9 +1,9 @@
 {
-  "name": "serious-beatmap-converter",
+  "name": "neri-beatmap-converter",
   "version": "0.3.0",
   "private": true,
   "type": "module",
-  "description": "SeriousBeatmapConverter —— 音游谱面 → osu! mania 转换台：O2Jam(.ojn/.ojm) 与 BMS(.bms/.bme/.bml/.bmx) 双模式，浏览器 UI（tab）+ 命令行（o2jam/bms/auto 子命令）；kernel(core) + 模式(modes) + 外壳(ui) 三层，共用唯一的 .osu 写出器、编码检测、混音与 .osz 打包",
+  "description": "NeriBeatmapConverter —— 音游谱面 → osu! mania 转换台：O2Jam(.ojn/.ojm) 与 BMS(.bms/.bme/.bml/.bmx) 双模式，浏览器 UI（tab）+ 命令行（o2jam/bms/auto 子命令）；kernel(core) + 模式(modes) + 外壳(ui) 三层，共用唯一的 .osu 写出器、编码检测、混音与 .osz 打包",
   "scripts": {
     "start": "node tools/serve.js",
     "serve": "node tools/serve.js",

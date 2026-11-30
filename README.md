@@ -1,4 +1,4 @@
-# SeriousBeatmapConverter
+# NeriBeatmapConverter
 
 音游谱面 → osu! mania 转换台（O2Jam / BMS，可扩展）。一个页面、一套命令行，把多种来源的谱面转成 osu! mania：
 
