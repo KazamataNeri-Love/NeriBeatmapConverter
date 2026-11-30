@@ -7,8 +7,8 @@
 - 排单门禁：全程 `WIP = 1`；前序单由人类回复「批准合并」并合并至 `main` 后，方可移除下一单 `blocked` 标签并开工。
 - 建单节奏：首批先在 GitHub 正式创建 #1、#2（回填编号并提交本文件至 `main` 清场）；#3、#4 先占位定序，待 #2 合并前由 ③ 研究通道补齐精确白名单与仿写样板、经 ② 里程总管核验后正式建单。
 - 批次顺序（下列 #1、#2 为实际 GitHub Issue 编号；第 3、4 项仍为批次占位序号）：
-  1. [ ] [#1](https://github.com/KazamataNeri-Love/NeriBeatmapConverter/issues/1) · Ready `[feat]` 统一项目展示名与包名（展示名 `NeriBeatmapConverter`；npm 包名 `neri-beatmap-converter`，首单全链路演练；`start.cmd` / `tools/bundle.mjs` 无旧展示名，列入 Non-Goals）
-  2. [ ] [#2](https://github.com/KazamataNeri-Love/NeriBeatmapConverter/issues/2) · blocked `[test][bms]` 补齐仓内极小纯文本 Golden 样本与无仓外 `OfficialBeatmaps` 自包含回归（ADR-003）；**前置依赖：#1 合并至 `main`**。优先补 BMS 纯文本样本与快照，保留有外部曲库时的 `OJN_ROOT` O2Jam 回归。
+  1. [x] [#1](https://github.com/KazamataNeri-Love/NeriBeatmapConverter/issues/1) · Merged `[feat]` 统一项目展示名与包名（展示名 `NeriBeatmapConverter`；npm 包名 `neri-beatmap-converter`，首单全链路演练；`start.cmd` / `tools/bundle.mjs` 无旧展示名，列入 Non-Goals）
+  2. [ ] [#2](https://github.com/KazamataNeri-Love/NeriBeatmapConverter/issues/2) · Ready `[test][bms]` 补齐仓内极小纯文本 Golden 样本与无仓外 `OfficialBeatmaps` 自包含回归（ADR-003）；**前置依赖：#1 合并至 `main`**。优先补 BMS 纯文本样本与快照，保留有外部曲库时的 `OJN_ROOT` O2Jam 回归。
   3. [ ] *(待建单 · blocked)* `[feat][bms]` BMS `#LNTYPE 2` 完整语义补齐 + 纯文本 Golden 快照；**前置依赖：#2 合并至 `main`**（白名单限 `src/modes/bms/` + `test/golden/**` + `tools/test-suite.js`，禁动 `src/core/` 与 `o2jam`）。
   4. [ ] *(待建单 · blocked · 可选收官)* `[feat][bms]` BMS DP 14K 实战校验与 `#RANDOM` 多重嵌套补强 + 纯文本 Golden 快照；**前置依赖：#3 合并至 `main`**（与 #3 白名单交集，强制串行；若耦合过高由 ② 里程总管顺延至 `v0.4-r2` 或交 ③ 研究通道拆单）。
 
