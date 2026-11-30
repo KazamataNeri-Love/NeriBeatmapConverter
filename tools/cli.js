@@ -36,7 +36,7 @@ import { findFfmpeg, hasEncoder, createFfmpegAudioContext, registerFfmpegEncoder
 /* ================================================================== 参数 */
 
 const USAGE = `
-SeriousBeatmapConverter —— 音游谱面 → osu! mania 批量转换（Node + 系统 ffmpeg）
+NeriBeatmapConverter —— 音游谱面 → osu! mania 批量转换（Node + 系统 ffmpeg）
 
 用法
   node tools/cli.js [模式] --in <dir> --out <dir> [选项]
