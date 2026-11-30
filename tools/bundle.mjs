@@ -159,7 +159,7 @@ const marker = '<script src="./vendor/lamejs/lame.min.js"></script>';
 const modScript = '<script type="module" src="./src/ui/shell.js"></script>';
 if (!src.includes(marker) || !src.includes(modScript))
   throw new Error('index.html 结构与预期不符（找不到 vendor/module 两个 script 标签）');
-let html = src.replace(marker + '\n' + modScript, bundle);
+let html = src.replace(marker + '\r\n' + modScript, bundle).replace(marker + '\n' + modScript, bundle);
 if (html.includes('type="module"')) throw new Error('产物里还有 type="module"（会被 file:// 拦）');
 
 fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
